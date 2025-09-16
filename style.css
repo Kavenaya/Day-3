@@ -1,0 +1,21 @@
+body{
+    background-image: url("cal bg.jpg");
+    color: brown;
+    text-align: center;
+}
+input{
+    width: 70px;
+    height: 40px;
+    font-size: 15px;
+    border-radius: 10px;
+}
+input[value="AC"] {
+  background-color: crimson;
+  color: white;
+}
+
+input[value="="] {
+  background-color: darkgreen;
+  color: white;
+}
+:hover.cal{background-color: brown}
